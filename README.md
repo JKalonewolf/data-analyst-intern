@@ -100,8 +100,7 @@ Built an interactive **E-Commerce Data Analytics Dashboard** in Power BI to visu
 
 ---
 certificate 
-<img width="1366" height="768" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/83f96d26-8572-4949-83dd-a78d1298bba8" />
-
+<img width="1366" height="768" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/3bb0aaac-06bd-4d81-b333-7aec0d9e7b94" />
 
 ## Author
 
