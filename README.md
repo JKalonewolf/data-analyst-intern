@@ -2,10 +2,9 @@
 
 An end-to-end data analysis project completed during my **Data Analyst Internship at Primeor Solutions**. Using a global e-commerce dataset, I cleaned the data in Excel, answered business questions with SQL, and built an interactive Power BI dashboard to present the findings.
 ---
+<img width="1366" height="768" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/2e44f79f-f94b-49c5-b6de-e32620e116ad" />
 <img width="1366" height="768" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/563d33a1-12c1-4e6d-90a1-3f75a953e65c" />
 <img width="1366" height="768" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/3b6b22a1-1ad6-49b6-bc43-9799afc290b1" />
-<img width="1366" height="768" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/2e44f79f-f94b-49c5-b6de-e32620e116ad" />
-
 ## Dataset
 
 | Attribute | Details |
@@ -100,6 +99,9 @@ Built an interactive **E-Commerce Data Analytics Dashboard** in Power BI to visu
 3. Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 
 ---
+certificate 
+<img width="1366" height="768" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/83f96d26-8572-4949-83dd-a78d1298bba8" />
+
 
 ## Author
 
