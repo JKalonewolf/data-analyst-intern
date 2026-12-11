@@ -1,0 +1,137 @@
+Level 1 Task 2.,
+,
+Total sales,"12,635,164.00"
+total profit,"1,467,757.25"
+Average Discount,14.29%
+Top 5 Products by Sales,
+product_name,Sum of sales
+"Apple Smart Phone, Full Size","86,936.00"
+"Cisco Smart Phone, Full Size","76,441.00"
+"Motorola Smart Phone, Full Size","73,159.00"
+"Nokia Smart Phone, Full Size","71,904.00"
+Canon imageCLASS 2200 Advanced Copier,"61,600.00"
+Grand Total,"370,040.00"
+,
+Top 5 Loss-Making Products,
+product_name,Sum of profit
+Cubify CubeX 3D Printer Double Head Print,-8879.97
+Lexmark MX611dhe Monochrome Laser Printer,-4589.97
+"Motorola Smart Phone, Cordless",-4447.04
+Cubify CubeX 3D Printer Triple Head Print,-3839.99
+"Bevis Round Table, Adjustable Height",-3649.89
+Grand Total,-25406.87
+,
+Analyze Region-wise Sales,
+region,Sum of sales
+Africa,783345.00
+Canada,66932.00
+Caribbean,323584.00
+Central,2821740.00
+Central Asia,752839.00
+East,678548.00
+EMEA,805053.00
+North,1248121.00
+North Asia,846991.00
+Oceania,1098253.00
+South,1600542.00
+Southeast Asia,883702.00
+West,725514.00
+Grand Total,12635164.00
+,
+Level 1 Task 3.,
+Pivot Table & Charts.,
+,
+"1,Sales by Region chart",
+region,Sum of sales
+Africa,783345.00
+Canada,66932.00
+Caribbean,323584.00
+Central,2821740.00
+Central Asia,752839.00
+East,678548.00
+EMEA,805053.00
+North,1248121.00
+North Asia,846991.00
+Oceania,1098253.00
+South,1600542.00
+Southeast Asia,883702.00
+West,725514.00
+Grand Total,12635164.00
+,
+,
+2.Profit by Category chart ,
+category,Sum of profit
+Furniture,286185.42
+Office Supplies,518266.28
+Technology,663305.55
+Grand Total,1467757.25
+,
+,
+,
+,
+,
+,
+,
+3.Segment-wise Sales analysis ,
+segment,Sum of sales
+Consumer,6503476.00
+Corporate,3822896.00
+Home Office,2308792.00
+Grand Total,12635164.00
+,
+,
+,
+,
+,
+,
+4.Monthly Sales Trend,
+Month,Sum of sales
+Apr-2011,"116,927.00"
+Apr-2012,"161,060.00"
+Apr-2013,"177,835.00"
+Apr-2014,"242,781.00"
+Aug-2011,"207,570.00"
+Aug-2012,"303,158.00"
+Aug-2013,"326,491.00"
+Aug-2014,"456,633.00"
+Dec-2011,"333,941.00"
+Dec-2012,"338,245.00"
+Dec-2013,"405,476.00"
+Dec-2014,"503,154.00"
+Feb-2011,"91,152.00"
+Feb-2012,"100,521.00"
+Feb-2013,"167,247.00"
+Feb-2014,"184,848.00"
+Jan-2011,"98,902.00"
+Jan-2012,"135,775.00"
+Jan-2013,"197,591.00"
+Jan-2014,"241,267.00"
+Jul-2011,"115,518.00"
+Jul-2012,"145,247.00"
+Jul-2013,"229,940.00"
+Jul-2014,"258,718.00"
+Jun-2011,"215,214.00"
+Jun-2012,"256,181.00"
+Jun-2013,"396,513.00"
+Jun-2014,"401,843.00"
+Mar-2011,"145,726.00"
+Mar-2012,"163,092.00"
+Mar-2013,"198,591.00"
+Mar-2014,"262,320.00"
+May-2011,"146,762.00"
+May-2012,"208,370.00"
+May-2013,"260,525.00"
+May-2014,"288,404.00"
+Nov-2011,"298,499.00"
+Nov-2012,"323,512.00"
+Nov-2013,"373,996.00"
+Nov-2014,"555,312.00"
+Oct-2011,"199,070.00"
+Oct-2012,"252,942.00"
+Oct-2013,"293,423.00"
+Oct-2014,"422,785.00"
+Sep-2011,"290,230.00"
+Sep-2012,"289,376.00"
+Sep-2013,"376,626.00"
+Sep-2014,"475,855.00"
+Grand Total,"12,635,164.00"
